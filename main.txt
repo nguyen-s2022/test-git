@@ -1,2 +1,4 @@
 This is version 1 of text.
 I will try to put it on GitHub
+
+This is added after branch "new file" is created
