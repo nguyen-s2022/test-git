@@ -1,8 +1,2 @@
-This is version 1 of text.
-I will try to put it on GitHub
-
-This is added after branch "new file" is created
-
-Module 1 and module 2 is created on branches
-
-The main branch is updated
+Main is updated
+Waitin for update from module 2 and 3
